@@ -35,17 +35,17 @@ This page shows where each College Board topic and each AI target is taught. Top
 | 3.2 Procedures | [Lesson 3.3 · Procedures and parameters](../units/03-lists-and-procedures/lesson-03-procedures-and-parameters.md); [Lesson 3.4 · Return values and procedural abstraction](../units/03-lists-and-procedures/lesson-04-return-values-and-abstraction.md) |
 | 3.3 Using Existing Code and Libraries | [Lesson 3.5 · Using existing code and libraries](../units/03-lists-and-procedures/lesson-05-existing-code-and-libraries.md); [Lab 3 · Calling an AI](../units/03-lists-and-procedures/labs/lab-03-calling-an-ai.md) |
 
-### Unit 4 · Making Data-Driven Decisions Using the Internet and AI *(planned)*
+### Unit 4 · Making Data-Driven Decisions Using the Internet and AI
 
 | Topic | Lesson |
 |---|---|
-| 4.1 The Internet | Lesson 4.1 |
-| 4.2 Effects of Technology | Lesson 4.2 |
-| 4.3 Privacy and Security | Lesson 4.3; Lab · Prompt privacy rewrite |
-| 4.4 Data Analysis | Lesson 4.4 |
-| 4.5 AI Algorithm Development | Lesson 4.5; Lab · Model trainer |
-| 4.6 Ethics and Effects of AI | Lessons 4.8, 4.9 |
-| 4.7 Machine Learning | Lessons 4.6, 4.7; Labs · Model trainer, Data audit |
+| 4.1 The Internet | [Lesson 4.1 · How the Internet works](../units/04-internet-data-and-ai/lesson-01-the-internet.md) |
+| 4.2 Effects of Technology | [Lesson 4.2 · Effects of technology](../units/04-internet-data-and-ai/lesson-02-effects-of-technology.md) |
+| 4.3 Privacy and Security | [Lesson 4.3 · Privacy and security](../units/04-internet-data-and-ai/lesson-03-privacy-and-security.md); [Lab 6 · Prompt privacy rewrite](../units/04-internet-data-and-ai/labs/lab-06-prompt-privacy-rewrite.md) |
+| 4.4 Data Analysis | [Lesson 4.4 · Data analysis](../units/04-internet-data-and-ai/lesson-04-data-analysis.md) |
+| 4.5 AI Algorithm Development | [Lesson 4.5 · AI algorithm development](../units/04-internet-data-and-ai/lesson-05-ai-algorithm-development.md); [Lab 4 · Train a classifier](../units/04-internet-data-and-ai/labs/lab-04-train-a-classifier.md) |
+| 4.6 Ethics and Effects of AI | [Lesson 4.8 · Ethics and effects of AI](../units/04-internet-data-and-ai/lesson-08-ethics-and-effects-of-ai.md); [Lesson 4.9 · AI and computing jobs](../units/04-internet-data-and-ai/lesson-09-ai-and-computing-jobs.md) |
+| 4.7 Machine Learning | [Lesson 4.6 · Machine learning](../units/04-internet-data-and-ai/lesson-06-machine-learning.md); [Lesson 4.7 · Data, bias and privacy](../units/04-internet-data-and-ai/lesson-07-data-bias-and-privacy.md); [Lab 4](../units/04-internet-data-and-ai/labs/lab-04-train-a-classifier.md); [Lab 5 · Data audit](../units/04-internet-data-and-ai/labs/lab-05-data-audit.md) |
 
 ### Unit 5 · Exploring Computing Technologies (optional, after the AP Exam) *(planned)*
 
@@ -61,11 +61,11 @@ This page shows where each College Board topic and each AI target is taught. Top
 
 | Target | Introduced | Developed or applied | Assessed |
 |---|---|---|---|
-| [CSP-1](https://ai-ed.omegabluecs.com/cte-ap-csp/#csp-1--how-ai-models-are-built-cb) How AI models are built | Lesson 1.4, Lab 1 | Lessons 4.5, 4.6 | Unit 4 model-trainer lab |
-| [CSP-2](https://ai-ed.omegabluecs.com/cte-ap-csp/#csp-2--data-accuracy-and-bias-cb) Data, accuracy and bias | Lesson 1.3 | Lesson 4.7 | Unit 4 data audit lab |
+| [CSP-1](https://ai-ed.omegabluecs.com/cte-ap-csp/#csp-1--how-ai-models-are-built-cb) How AI models are built | Lesson 1.4, Lab 1 | Lessons 4.5, 4.6 | Lab 4 · Train a classifier |
+| [CSP-2](https://ai-ed.omegabluecs.com/cte-ap-csp/#csp-2--data-accuracy-and-bias-cb) Data, accuracy and bias | Lesson 1.3 | Lesson 4.7 | Lab 5 · Data audit |
 | [CSP-3](https://ai-ed.omegabluecs.com/cte-ap-csp/#csp-3--code-with-and-without-ai-cb) Code with and without AI | Lessons 1.7–1.9 | Unit 2 (Lessons 2.1, 2.5, 2.6; Lab 2), Lesson 3.5 | Unit 1 mini app; Unit 2 paired build; Unit 3 practice project |
 | [CSP-4](https://ai-ed.omegabluecs.com/cte-ap-csp/#csp-4--choosing-the-level-of-automation-cb) Choosing the level of automation | Lesson 1.5 | Lab 1; Lab 2; every AI activity | Lesson 1.5 scenario task; Unit 2 paired build memo |
-| [CSP-5](https://ai-ed.omegabluecs.com/cte-ap-csp/#csp-5--privacy-when-using-ai-cb) Privacy when using AI | Lesson 1.1 (ground rules) | Lab 1; Lab 3 input check; Lessons 4.3, 4.7 | Unit 4 prompt privacy lab |
+| [CSP-5](https://ai-ed.omegabluecs.com/cte-ap-csp/#csp-5--privacy-when-using-ai-cb) Privacy when using AI | Lesson 1.1 (ground rules) | Lab 1; Lab 3 input check; Lessons 4.3, 4.7 | Lab 6 · Prompt privacy rewrite |
 | [CSP-6](https://ai-ed.omegabluecs.com/cte-ap-csp/#csp-6--build-an-ai-application-cb) Build an AI application | Lab 3 · Calling an AI | Unit 3 practice project | AI Create Project |
 | [CSP-7](https://ai-ed.omegabluecs.com/cte-ap-csp/#csp-7--ethics-and-effects-of-ai-cb--ext) Ethics and effects of AI | Lesson 4.2 | Lessons 4.8, 4.9; Unit 5 | Lesson 4.8 system evaluation; Lesson 4.9 careers note |
 

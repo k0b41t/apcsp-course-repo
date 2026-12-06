@@ -24,9 +24,9 @@ Fill this table in once the AI labs and Progress Checks are published with the f
 | Unit | Topic questions | Progress Check | AI labs | Our labs it may replace |
 |---|---|---|---|---|
 | 1 | Topics 1.1–1.7 | Unit 1 | TBD (spring 2027) | Lab 1 · Same prompt, different answers |
-| 2 | Topics 2.1–2.6 | Unit 2 | TBD | Lab · Debug the AI |
-| 3 | Topics 3.1–3.3 | Unit 3 | TBD | Lab · Calling an AI |
-| 4 | Topics 4.1–4.7 | Unit 4 | TBD | Model-trainer, data audit, prompt privacy labs |
+| 2 | Topics 2.1–2.6 | Unit 2 | TBD | Lab 2 · Debug the AI |
+| 3 | Topics 3.1–3.3 | Unit 3 | TBD | Lab 3 · Calling an AI |
+| 4 | Topics 4.1–4.7 | Unit 4 | TBD | Labs 4–6 (train a classifier, data audit, prompt privacy) |
 | 5 | Topics 5.1–5.5 (optional, not on the exam) | — | — | — |
 
 *Last verified: 2026-12-05, against the College Board's [AP CSP redesign page](https://apcentral.collegeboard.org/courses/ap-computer-science-principles/redesign).*

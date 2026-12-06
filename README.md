@@ -36,7 +36,7 @@ Lessons tag the AI targets they teach and link back to the target and its rubric
 | 1 | [Creating Purposeful Apps and Programs](units/01-purposeful-apps/) | ~31 | Drafted, approved |
 | 2 | [Building Solutions Using Selection and Iteration](units/02-selection-and-iteration/) | ~31 | Drafted, approved |
 | 3 | [Developing with Abstraction Using Lists and Procedures](units/03-lists-and-procedures/) | ~26 | Drafted for review |
-| 4 | Making Data-Driven Decisions Using the Internet and AI | ~30 | Planned |
+| 4 | [Making Data-Driven Decisions Using the Internet and AI](units/04-internet-data-and-ai/) | ~32 | Drafted for review |
 | — | AI Create Project (mid March to April 30) | ~20 | Planned |
 | 5 | Exploring Computing Technologies (optional, after the AP Exam) | ~15–20 | Planned |
 
