@@ -33,8 +33,8 @@ Lessons tag the AI targets they teach and link back to the target and its rubric
 
 | Unit | Title (College Board) | Days | Status |
 |---|---|---|---|
-| 1 | [Creating Purposeful Apps and Programs](units/01-purposeful-apps/) | ~30 | In progress |
-| 2 | Building Solutions Using Selection and Iteration | ~30 | Planned |
+| 1 | [Creating Purposeful Apps and Programs](units/01-purposeful-apps/) | ~31 | Drafted, approved |
+| 2 | [Building Solutions Using Selection and Iteration](units/02-selection-and-iteration/) | ~31 | Drafted for review |
 | 3 | Developing with Abstraction Using Lists and Procedures | ~25 | Planned |
 | 4 | Making Data-Driven Decisions Using the Internet and AI | ~30 | Planned |
 | — | AI Create Project (mid March to April 30) | ~20 | Planned |

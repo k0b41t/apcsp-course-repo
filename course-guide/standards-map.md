@@ -16,16 +16,16 @@ This page shows where each College Board topic and each AI target is taught. Top
 | 1.6 Variables | [Lesson 1.8 · Variables](../units/01-purposeful-apps/lesson-08-variables.md) |
 | 1.7 Mathematical Expressions | [Lesson 1.9 · Mathematical expressions](../units/01-purposeful-apps/lesson-09-mathematical-expressions.md) |
 
-### Unit 2 · Building Solutions Using Selection and Iteration *(planned)*
+### Unit 2 · Building Solutions Using Selection and Iteration
 
 | Topic | Lesson |
 |---|---|
-| 2.1 Program Design and Development | Lesson 2.1 |
-| 2.2 Boolean Expressions | Lesson 2.2 |
-| 2.3 Selection | Lesson 2.3 |
-| 2.4 Iteration | Lesson 2.4 |
-| 2.5 Algorithm Development | Lesson 2.5 |
-| 2.6 Errors | Lesson 2.6; Lab · Debug the AI |
+| 2.1 Program Design and Development | [Lesson 2.1 · Program design and development](../units/02-selection-and-iteration/lesson-01-program-design-and-development.md) |
+| 2.2 Boolean Expressions | [Lesson 2.2 · Boolean expressions](../units/02-selection-and-iteration/lesson-02-boolean-expressions.md) |
+| 2.3 Selection | [Lesson 2.3 · Selection](../units/02-selection-and-iteration/lesson-03-selection.md) |
+| 2.4 Iteration | [Lesson 2.4 · Iteration](../units/02-selection-and-iteration/lesson-04-iteration.md) |
+| 2.5 Algorithm Development | [Lesson 2.5 · Algorithm development](../units/02-selection-and-iteration/lesson-05-algorithm-development.md) |
+| 2.6 Errors | [Lesson 2.6 · Errors and testing](../units/02-selection-and-iteration/lesson-06-errors-and-testing.md); [Lab 2 · Debug the AI](../units/02-selection-and-iteration/labs/lab-02-debug-the-ai.md) |
 
 ### Unit 3 · Developing with Abstraction Using Lists and Procedures *(planned)*
 
@@ -63,8 +63,8 @@ This page shows where each College Board topic and each AI target is taught. Top
 |---|---|---|---|
 | [CSP-1](https://ai-ed.omegabluecs.com/cte-ap-csp/#csp-1--how-ai-models-are-built-cb) How AI models are built | Lesson 1.4, Lab 1 | Lessons 4.5, 4.6 | Unit 4 model-trainer lab |
 | [CSP-2](https://ai-ed.omegabluecs.com/cte-ap-csp/#csp-2--data-accuracy-and-bias-cb) Data, accuracy and bias | Lesson 1.3 | Lesson 4.7 | Unit 4 data audit lab |
-| [CSP-3](https://ai-ed.omegabluecs.com/cte-ap-csp/#csp-3--code-with-and-without-ai-cb) Code with and without AI | Lessons 1.7–1.9 | Unit 2 (Lessons 2.1, 2.5, 2.6; Debug the AI lab), Lesson 3.5 | Unit 1 mini app; Unit 2 paired build |
-| [CSP-4](https://ai-ed.omegabluecs.com/cte-ap-csp/#csp-4--choosing-the-level-of-automation-cb) Choosing the level of automation | Lesson 1.5 | Lab 1; Unit 2 paired build; every AI activity | Lesson 1.5 scenario task |
+| [CSP-3](https://ai-ed.omegabluecs.com/cte-ap-csp/#csp-3--code-with-and-without-ai-cb) Code with and without AI | Lessons 1.7–1.9 | Unit 2 (Lessons 2.1, 2.5, 2.6; Lab 2), Lesson 3.5 | Unit 1 mini app; Unit 2 paired build |
+| [CSP-4](https://ai-ed.omegabluecs.com/cte-ap-csp/#csp-4--choosing-the-level-of-automation-cb) Choosing the level of automation | Lesson 1.5 | Lab 1; Lab 2; every AI activity | Lesson 1.5 scenario task; Unit 2 paired build memo |
 | [CSP-5](https://ai-ed.omegabluecs.com/cte-ap-csp/#csp-5--privacy-when-using-ai-cb) Privacy when using AI | Lesson 1.1 (ground rules) | Lab 1; Lessons 4.3, 4.7 | Unit 4 prompt privacy lab |
 | [CSP-6](https://ai-ed.omegabluecs.com/cte-ap-csp/#csp-6--build-an-ai-application-cb) Build an AI application | Unit 3 lab · Calling an AI | Unit 3 practice project | AI Create Project |
 | [CSP-7](https://ai-ed.omegabluecs.com/cte-ap-csp/#csp-7--ethics-and-effects-of-ai-cb--ext) Ethics and effects of AI | Lesson 4.2 | Lessons 4.8, 4.9; Unit 5 | Lesson 4.8 system evaluation; Lesson 4.9 careers note |
