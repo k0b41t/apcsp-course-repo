@@ -44,7 +44,7 @@ Students will be able to:
 
 | Time | Activity |
 |---|---|
-| 15 min | **Strings:** concatenation (`"Hi, " + nickname`) and slicing (`word[0:3]`). Note that Python starts counting at 0, while the AP exam reference sheet's list positions start at 1. |
+| 15 min | **Strings:** concatenation (`"Hi, " + nickname`) and slicing (`word[0:3]`). Python counts positions from 0, and so does the redesigned course's exam pseudocode. |
 | 25 min | **Practice:** build a program that takes a made-up username and a city, then prints an initials badge and a greeting. |
 | 10 min | **Exit check:** "What does `"computer"[3:6]` print?" |
 
@@ -73,4 +73,4 @@ Tracing sheets, the badge program and the bug-fix task, all formative evidence t
 ## Teacher notes
 
 - Plant the bug in the AI version ahead of time and keep it on file. Live AI output varies, so don't count on the AI making a mistake on its own.
-- Explicitly contrast Python indexing (from 0) with the College Board pseudocode on the exam reference sheet (from 1).
+- The redesigned exam pseudocode (fall 2027) counts from 0, like Python. Older AP practice materials count list positions from 1, so warn students if you use them.

@@ -13,6 +13,10 @@ The College Board's own resources are used as published, and the lessons in this
 | AI Create Project directions | Official project rules and scoring | Linked from `projects/ai-create-project/`, never copied |
 | AP Digital Portfolio | Where students submit the AI Create Project | Submission by April 30 |
 
+## Older practice materials
+
+The redesigned exam pseudocode (fall 2027 framework preview) changed from the earlier reference sheet. It uses lowercase `and`, `or` and `not`, `for j in range(n)` and `while (condition)` loops, `random(a, b)`, and **zero-based** list indexing. Practice questions written for earlier exams use the old notation: `REPEAT`, uppercase `AND`, `RANDOM` and list positions that start at 1. Use them only with a note to students, and recheck against the final reference sheet in spring 2027.
+
 ## By unit
 
 Fill this table in once the AI labs and Progress Checks are published with the final CED.

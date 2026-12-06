@@ -43,7 +43,7 @@ Students will be able to:
 
 | Time | Activity |
 |---|---|
-| 10 min | **Mini-lesson:** `import random` and `random.randint(a, b)`, which returns an integer from a through b *inclusive*, like `RANDOM(a, b)` on the exam reference sheet. |
+| 10 min | **Mini-lesson:** `import random` and `random.randint(a, b)`, which returns an integer from a through b *inclusive*, like `random(a, b)` in the redesigned exam pseudocode. |
 | 25 min | **Practice:** a dice roller, a "pick a random study break activity" program, and a predict question: what values can `random.randint(1, 6) + random.randint(1, 6)` produce? |
 | 10 min | **Connect to AI:** randomness is part of why AI gives different outputs (Lesson 1.4). Ask: "When is random behavior useful? When is it a problem?" |
 | 5 min | **Exit check:** "List every possible value of `random.randint(3, 7) * 2`." |
