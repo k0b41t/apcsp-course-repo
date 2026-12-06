@@ -1,6 +1,6 @@
 # Standards Map
 
-This page shows where each College Board topic and each AI target is taught. Topic codes come from the College Board's fall 2027 **preview** course framework and will be checked against the final Course and Exam Description in spring 2027. Topics in units not yet written are marked *planned*.
+This page shows where each College Board topic and each AI target is taught. Topic codes come from the College Board's fall 2027 **preview** course framework and will be checked against the final Course and Exam Description in spring 2027. Every topic links to the lesson that teaches it.
 
 ## College Board topics → lessons
 
@@ -47,15 +47,19 @@ This page shows where each College Board topic and each AI target is taught. Top
 | 4.6 Ethics and Effects of AI | [Lesson 4.8 · Ethics and effects of AI](../units/04-internet-data-and-ai/lesson-08-ethics-and-effects-of-ai.md); [Lesson 4.9 · AI and computing jobs](../units/04-internet-data-and-ai/lesson-09-ai-and-computing-jobs.md) |
 | 4.7 Machine Learning | [Lesson 4.6 · Machine learning](../units/04-internet-data-and-ai/lesson-06-machine-learning.md); [Lesson 4.7 · Data, bias and privacy](../units/04-internet-data-and-ai/lesson-07-data-bias-and-privacy.md); [Lab 4](../units/04-internet-data-and-ai/labs/lab-04-train-a-classifier.md); [Lab 5 · Data audit](../units/04-internet-data-and-ai/labs/lab-05-data-audit.md) |
 
-### Unit 5 · Exploring Computing Technologies (optional, after the AP Exam) *(planned)*
+### Unit 5 · Exploring Computing Technologies (optional, after the AP Exam)
 
 | Topic | Lesson |
 |---|---|
-| 5.1 Hardware | Lesson 5.1 |
-| 5.2 Software | Lesson 5.2 |
-| 5.3 Troubleshooting | Lesson 5.3 |
-| 5.4 Emerging Technology | Lesson 5.4 |
-| 5.5 Career Exploration | Lesson 5.5 |
+| 5.1 Hardware | [Lesson 5.1 · Hardware: inside a computer](../units/05-computing-technologies/lesson-01-hardware.md) |
+| 5.2 Software | [Lesson 5.2 · Software and the operating system](../units/05-computing-technologies/lesson-02-software.md) |
+| 5.3 Troubleshooting | [Lesson 5.3 · Troubleshooting](../units/05-computing-technologies/lesson-03-troubleshooting.md) |
+| 5.4 Emerging Technology | [Lesson 5.4 · Emerging technology](../units/05-computing-technologies/lesson-04-emerging-technology.md) |
+| 5.5 Career Exploration | [Lesson 5.5 · Career exploration and the pathway](../units/05-computing-technologies/lesson-05-career-exploration.md) |
+
+### AI Create Project
+
+The [AI Create Project](../projects/ai-create-project/) (mid March to April 30) draws on Units 1–4 and assesses CSP-6.
 
 ## AI targets → lessons
 
@@ -66,8 +70,8 @@ This page shows where each College Board topic and each AI target is taught. Top
 | [CSP-3](https://ai-ed.omegabluecs.com/cte-ap-csp/#csp-3--code-with-and-without-ai-cb) Code with and without AI | Lessons 1.7–1.9 | Unit 2 (Lessons 2.1, 2.5, 2.6; Lab 2), Lesson 3.5 | Unit 1 mini app; Unit 2 paired build; Unit 3 practice project |
 | [CSP-4](https://ai-ed.omegabluecs.com/cte-ap-csp/#csp-4--choosing-the-level-of-automation-cb) Choosing the level of automation | Lesson 1.5 | Lab 1; Lab 2; every AI activity | Lesson 1.5 scenario task; Unit 2 paired build memo |
 | [CSP-5](https://ai-ed.omegabluecs.com/cte-ap-csp/#csp-5--privacy-when-using-ai-cb) Privacy when using AI | Lesson 1.1 (ground rules) | Lab 1; Lab 3 input check; Lessons 4.3, 4.7 | Lab 6 · Prompt privacy rewrite |
-| [CSP-6](https://ai-ed.omegabluecs.com/cte-ap-csp/#csp-6--build-an-ai-application-cb) Build an AI application | Lab 3 · Calling an AI | Unit 3 practice project | AI Create Project |
-| [CSP-7](https://ai-ed.omegabluecs.com/cte-ap-csp/#csp-7--ethics-and-effects-of-ai-cb--ext) Ethics and effects of AI | Lesson 4.2 | Lessons 4.8, 4.9; Unit 5 | Lesson 4.8 system evaluation; Lesson 4.9 careers note |
+| [CSP-6](https://ai-ed.omegabluecs.com/cte-ap-csp/#csp-6--build-an-ai-application-cb) Build an AI application | Lab 3 · Calling an AI | Unit 3 practice project | [AI Create Project](../projects/ai-create-project/) |
+| [CSP-7](https://ai-ed.omegabluecs.com/cte-ap-csp/#csp-7--ethics-and-effects-of-ai-cb--ext) Ethics and effects of AI | Lesson 4.2 | Lessons 4.8, 4.9; Lessons 5.4, 5.5 | Lesson 4.8 system evaluation; Lesson 4.9 careers note |
 
 ## AP CSP practices with an AI focus
 

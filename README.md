@@ -37,8 +37,8 @@ Lessons tag the AI targets they teach and link back to the target and its rubric
 | 2 | [Building Solutions Using Selection and Iteration](units/02-selection-and-iteration/) | ~31 | Drafted, approved |
 | 3 | [Developing with Abstraction Using Lists and Procedures](units/03-lists-and-procedures/) | ~26 | Drafted for review |
 | 4 | [Making Data-Driven Decisions Using the Internet and AI](units/04-internet-data-and-ai/) | ~32 | Drafted for review |
-| — | AI Create Project (mid March to April 30) | ~20 | Planned |
-| 5 | Exploring Computing Technologies (optional, after the AP Exam) | ~15–20 | Planned |
+| — | [AI Create Project](projects/ai-create-project/) (mid March to April 30) | ~20 | Drafted for review (official rules due spring 2027) |
+| 5 | [Exploring Computing Technologies](units/05-computing-technologies/) (optional, after the AP Exam) | ~16 | Drafted for review |
 
 The full calendar is in [pacing](course-guide/pacing.md). The [standards map](course-guide/standards-map.md) shows where every College Board topic and every AI target is taught.
 

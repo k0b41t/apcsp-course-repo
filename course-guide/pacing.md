@@ -10,7 +10,7 @@ Built around a 175-day year with 50-minute class periods. The day counts are pla
 | Feb–mid Mar | [Unit 4 · Making Data-Driven Decisions Using the Internet and AI](../units/04-internet-data-and-ai/) | ~32 | Labs 4–6; Unit 4 Progress Check |
 | mid Mar–Apr 30 | [AI Create Project](../projects/ai-create-project/) | ~20 | At least the class time the College Board requires (to be confirmed in the final CED); submit in the AP Digital Portfolio by April 30 |
 | May | Exam review and AP Exam | ~15 | Full practice exam |
-| After the exam | Unit 5 · Exploring Computing Technologies (optional, not on the exam) | ~15–20 | Hardware teardown; careers in the pathway |
+| After the exam | [Unit 5 · Exploring Computing Technologies](../units/05-computing-technologies/) (optional, not on the exam) | ~16 | Hardware teardown; careers in the pathway |
 
 ## Weekly rhythm (suggested)
 
