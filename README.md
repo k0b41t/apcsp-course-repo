@@ -1,1 +1,71 @@
-# apcsp-course-repo
+# AP Computer Science Principles — Course Repository
+
+The full AP Computer Science Principles (AP CSP) course for the Digital Technology pathway (AP CSP → AP Networking → AP Cybersecurity): units, lessons, labs, projects and handouts.
+
+| | |
+|---|---|
+| **Course** | AP Computer Science Principles, redesigned course (College Board, effective fall 2027) |
+| **First taught** | 2027–28 school year |
+| **Grade band** | 9–12 (usually taken in grade 9 or 10) |
+| **Length** | Full year, about 175 instructional days |
+| **Prerequisites** | None. Algebra 1 or concurrent enrollment helps. |
+| **Programming language** | Python. Check it against the College Board's approved text-based language list (due summer 2027). |
+| **AI tools** | District-approved, district-provisioned tools only, named by type (see [AI in this course](course-guide/ai-in-this-course.md)) |
+| **License** | MIT (see `LICENSE`) |
+
+## How this repo fits with the AI Education guide
+
+This repo holds **how the course is taught**. The [AI Education guide](https://ai-ed.omegabluecs.com/) (repo [`k0b41t/ai-edu`](https://github.com/k0b41t/ai-edu)) holds **what is taught, why, and how it is assessed**: the CTE graduate profile, the AP CSP AI targets (CSP-1 to CSP-7), their rationale and their rubrics.
+
+Lessons tag the AI targets they teach and link back to the target and its rubric. They never copy them, so the guide stays the single source.
+
+| Target | What students can do | Rubric |
+|---|---|---|
+| [CSP-1](https://ai-ed.omegabluecs.com/cte-ap-csp/#csp-1--how-ai-models-are-built-cb) | Explain how AI models are built | [Rubric](https://ai-ed.omegabluecs.com/rubrics-ap-csp/#csp-1--how-ai-models-are-built) |
+| [CSP-2](https://ai-ed.omegabluecs.com/cte-ap-csp/#csp-2--data-accuracy-and-bias-cb) | Connect training data to accuracy, privacy and bias | [Rubric](https://ai-ed.omegabluecs.com/rubrics-ap-csp/#csp-2--data-accuracy-and-bias) |
+| [CSP-3](https://ai-ed.omegabluecs.com/cte-ap-csp/#csp-3--code-with-and-without-ai-cb) | Write, test and debug code with and without AI | [Rubric](https://ai-ed.omegabluecs.com/rubrics-ap-csp/#csp-3--code-with-and-without-ai) |
+| [CSP-4](https://ai-ed.omegabluecs.com/cte-ap-csp/#csp-4--choosing-the-level-of-automation-cb) | Choose the right level of automation | [Rubric](https://ai-ed.omegabluecs.com/rubrics-ap-csp/#csp-4--choosing-the-level-of-automation) |
+| [CSP-5](https://ai-ed.omegabluecs.com/cte-ap-csp/#csp-5--privacy-when-using-ai-cb) | Protect privacy when using AI | [Rubric](https://ai-ed.omegabluecs.com/rubrics-ap-csp/#csp-5--privacy-when-using-ai) |
+| [CSP-6](https://ai-ed.omegabluecs.com/cte-ap-csp/#csp-6--build-an-ai-application-cb) | Build an AI application for real users | [Rubric](https://ai-ed.omegabluecs.com/rubrics-ap-csp/#csp-6--build-an-ai-application) |
+| [CSP-7](https://ai-ed.omegabluecs.com/cte-ap-csp/#csp-7--ethics-and-effects-of-ai-cb--ext) | Evaluate the ethics and effects of AI | [Rubric](https://ai-ed.omegabluecs.com/rubrics-ap-csp/#csp-7--ethics-and-effects-of-ai) |
+
+## Course map
+
+| Unit | Title (College Board) | Days | Status |
+|---|---|---|---|
+| 1 | [Creating Purposeful Apps and Programs](units/01-purposeful-apps/) | ~30 | In progress |
+| 2 | Building Solutions Using Selection and Iteration | ~30 | Planned |
+| 3 | Developing with Abstraction Using Lists and Procedures | ~25 | Planned |
+| 4 | Making Data-Driven Decisions Using the Internet and AI | ~30 | Planned |
+| — | AI Create Project (mid March to April 30) | ~20 | Planned |
+| 5 | Exploring Computing Technologies (optional, after the AP Exam) | ~15–20 | Planned |
+
+The full calendar is in [pacing](course-guide/pacing.md). The [standards map](course-guide/standards-map.md) shows where every College Board topic and every AI target is taught.
+
+## Repo layout
+
+```
+README.md                 this file
+CLAUDE.md                 rules for editing this repo
+course-guide/
+  pacing.md               year calendar
+  standards-map.md        College Board topics and AI targets → lessons
+  cb-resources.md         College Board resources (AP Classroom, Progress Checks, AI labs) by unit
+  ai-in-this-course.md    AI types, access, classroom safeguards, attribution
+  templates/              unit, lesson, lab and project templates
+units/NN-name/
+  README.md               unit overview and header
+  lesson-NN-name.md       one file per lesson
+  labs/  projects/  handouts/
+projects/ai-create-project/   the AI Create Project (cross-unit)
+```
+
+## Using College Board materials
+
+College Board materials (the Course and Exam Description, AP Classroom topic questions, Progress Checks, the AI labs and the AI Create Project rules) are used as published. Lessons say which resource to use and when, but they don't copy it. Teachers get them through AP Classroom and AP Central.
+
+## Framework note
+
+Topic, learning objective and practice codes come from the College Board's **preview** course framework for fall 2027. The final Course and Exam Description is due in spring 2027. When it is published, every code in this repo will be checked against it.
+
+*Last verified: 2026-12-05.*

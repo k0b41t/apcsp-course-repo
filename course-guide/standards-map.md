@@ -1,0 +1,81 @@
+# Standards Map
+
+This page shows where each College Board topic and each AI target is taught. Topic codes come from the College Board's fall 2027 **preview** course framework and will be checked against the final Course and Exam Description in spring 2027. Topics in units not yet written are marked *planned*.
+
+## College Board topics → lessons
+
+### Unit 1 · Creating Purposeful Apps and Programs
+
+| Topic | Lesson |
+|---|---|
+| 1.1 Purpose and Behavior | [Lesson 1.2 · Programs have a purpose](../units/01-purposeful-apps/lesson-02-programs-have-a-purpose.md) |
+| 1.2 Benefits of Collaboration | [Lesson 1.3 · Teams build better apps](../units/01-purposeful-apps/lesson-03-teams-build-better-apps.md) |
+| 1.3 Responsible AI and Human Decision Making | [Lesson 1.4 · How AI decides](../units/01-purposeful-apps/lesson-04-how-ai-decides.md); [Lesson 1.5 · Automate, augment or do it yourself](../units/01-purposeful-apps/lesson-05-automate-augment-or-do-it-yourself.md); [Lab 1](../units/01-purposeful-apps/labs/lab-01-same-prompt-different-answers.md) |
+| 1.4 Binary Representation | [Lesson 1.6 · Bits and binary](../units/01-purposeful-apps/lesson-06-bits-and-binary.md) |
+| 1.5 Sequencing | [Lesson 1.7 · Sequencing](../units/01-purposeful-apps/lesson-07-sequencing.md) |
+| 1.6 Variables | [Lesson 1.8 · Variables](../units/01-purposeful-apps/lesson-08-variables.md) |
+| 1.7 Mathematical Expressions | [Lesson 1.9 · Mathematical expressions](../units/01-purposeful-apps/lesson-09-mathematical-expressions.md) |
+
+### Unit 2 · Building Solutions Using Selection and Iteration *(planned)*
+
+| Topic | Lesson |
+|---|---|
+| 2.1 Program Design and Development | Lesson 2.1 |
+| 2.2 Boolean Expressions | Lesson 2.2 |
+| 2.3 Selection | Lesson 2.3 |
+| 2.4 Iteration | Lesson 2.4 |
+| 2.5 Algorithm Development | Lesson 2.5 |
+| 2.6 Errors | Lesson 2.6; Lab · Debug the AI |
+
+### Unit 3 · Developing with Abstraction Using Lists and Procedures *(planned)*
+
+| Topic | Lesson |
+|---|---|
+| 3.1 Lists | Lessons 3.1, 3.2 |
+| 3.2 Procedures | Lessons 3.3, 3.4 |
+| 3.3 Using Existing Code and Libraries | Lesson 3.5; Lab · Calling an AI |
+
+### Unit 4 · Making Data-Driven Decisions Using the Internet and AI *(planned)*
+
+| Topic | Lesson |
+|---|---|
+| 4.1 The Internet | Lesson 4.1 |
+| 4.2 Effects of Technology | Lesson 4.2 |
+| 4.3 Privacy and Security | Lesson 4.3; Lab · Prompt privacy rewrite |
+| 4.4 Data Analysis | Lesson 4.4 |
+| 4.5 AI Algorithm Development | Lesson 4.5; Lab · Model trainer |
+| 4.6 Ethics and Effects of AI | Lessons 4.8, 4.9 |
+| 4.7 Machine Learning | Lessons 4.6, 4.7; Labs · Model trainer, Data audit |
+
+### Unit 5 · Exploring Computing Technologies (optional, after the AP Exam) *(planned)*
+
+| Topic | Lesson |
+|---|---|
+| 5.1 Hardware | Lesson 5.1 |
+| 5.2 Software | Lesson 5.2 |
+| 5.3 Troubleshooting | Lesson 5.3 |
+| 5.4 Emerging Technology | Lesson 5.4 |
+| 5.5 Career Exploration | Lesson 5.5 |
+
+## AI targets → lessons
+
+| Target | Introduced | Developed or applied | Assessed |
+|---|---|---|---|
+| [CSP-1](https://ai-ed.omegabluecs.com/cte-ap-csp/#csp-1--how-ai-models-are-built-cb) How AI models are built | Lesson 1.4, Lab 1 | Lessons 4.5, 4.6 | Unit 4 model-trainer lab |
+| [CSP-2](https://ai-ed.omegabluecs.com/cte-ap-csp/#csp-2--data-accuracy-and-bias-cb) Data, accuracy and bias | Lesson 1.3 | Lesson 4.7 | Unit 4 data audit lab |
+| [CSP-3](https://ai-ed.omegabluecs.com/cte-ap-csp/#csp-3--code-with-and-without-ai-cb) Code with and without AI | Lessons 1.7–1.9 | Unit 2 (Lessons 2.1, 2.5, 2.6; Debug the AI lab), Lesson 3.5 | Unit 1 mini app; Unit 2 paired build |
+| [CSP-4](https://ai-ed.omegabluecs.com/cte-ap-csp/#csp-4--choosing-the-level-of-automation-cb) Choosing the level of automation | Lesson 1.5 | Lab 1; Unit 2 paired build; every AI activity | Lesson 1.5 scenario task |
+| [CSP-5](https://ai-ed.omegabluecs.com/cte-ap-csp/#csp-5--privacy-when-using-ai-cb) Privacy when using AI | Lesson 1.1 (ground rules) | Lab 1; Lessons 4.3, 4.7 | Unit 4 prompt privacy lab |
+| [CSP-6](https://ai-ed.omegabluecs.com/cte-ap-csp/#csp-6--build-an-ai-application-cb) Build an AI application | Unit 3 lab · Calling an AI | Unit 3 practice project | AI Create Project |
+| [CSP-7](https://ai-ed.omegabluecs.com/cte-ap-csp/#csp-7--ethics-and-effects-of-ai-cb--ext) Ethics and effects of AI | Lesson 4.2 | Lessons 4.8, 4.9; Unit 5 | Lesson 4.8 system evaluation; Lesson 4.9 careers note |
+
+## AP CSP practices with an AI focus
+
+| Practice | Where it starts |
+|---|---|
+| 1.C Determine appropriate AI automation level | Lesson 1.5 |
+| 2.A Write code implementing an algorithm (with and without AI tools) | Lesson 1.7 |
+| 3.F Evaluate accuracy of code and outputs | Lesson 1.7, Lab 1 |
+| 4.C Document attribution for AI and external sources | Lesson 1.1 (AI-use log) and every coding lesson |
+| 5.C Evaluate data sets for privacy and bias | Lesson 1.3 (intro); Unit 4 |
+| 5.E Variable outcomes from probabilistic AI | Lesson 1.4, Lab 1 |
