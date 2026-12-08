@@ -9,6 +9,8 @@
 | **AI type** | None |
 | **No-AI alternative** | Not needed |
 
+**Student handout:** [Bot Builder student handout (PDF)](https://github.com/k0b41t/apcsp-course-repo/blob/main/projects/bot-builder/student-handout.pdf). Print one per team. It gives teams the mission, the parts, the rules, the checkpoints and the scoring, and leaves the plan to them. The rest of this page is the teacher guide: a full walkthrough with hints you can give teams when they are stuck.
+
 ## The task (student-facing)
 
 Your team will build a **Bot Builder**: a Python app that makes a random robot from 24 parts. Each bot gets one **head**, one **body** and one **base**, stacked into one picture, plus a list of its parts (its "traits"). With 8 of each, there are 8 × 8 × 8 = **512 different bots**.
