@@ -9,7 +9,7 @@ This page shows where each College Board topic and each AI target is taught. Top
 | Topic | Lesson |
 |---|---|
 | 1.1 Purpose and Behavior | [Lesson 1.2 · Programs have a purpose](../units/01-purposeful-apps/lesson-02-programs-have-a-purpose.md) |
-| 1.2 Benefits of Collaboration | [Lesson 1.3 · Teams build better apps](../units/01-purposeful-apps/lesson-03-teams-build-better-apps.md) |
+| 1.2 Benefits of Collaboration | [Lesson 1.3 · Teams build better apps](../units/01-purposeful-apps/lesson-03-teams-build-better-apps.md); [Bot Builder](../projects/bot-builder/README.md) (team build with a Kanban board) |
 | 1.3 Responsible AI and Human Decision Making | [Lesson 1.4 · How AI decides](../units/01-purposeful-apps/lesson-04-how-ai-decides.md); [Lesson 1.5 · Automate, augment or do it yourself](../units/01-purposeful-apps/lesson-05-automate-augment-or-do-it-yourself.md); [Lab 1](../units/01-purposeful-apps/labs/lab-01-same-prompt-different-answers.md) |
 | 1.4 Binary Representation | [Lesson 1.6 · Bits and binary](../units/01-purposeful-apps/lesson-06-bits-and-binary.md) |
 | 1.5 Sequencing | [Lesson 1.7 · Sequencing](../units/01-purposeful-apps/lesson-07-sequencing.md) |
