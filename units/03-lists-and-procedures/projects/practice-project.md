@@ -9,6 +9,8 @@
 | **AI type** | Coding assistant (optional, credited); classroom `ask_ai()` (optional feature) |
 | **No-AI alternative** | Build without the coding assistant, and use the mock `ask_ai()` if you add an AI feature. CSP-3's "with AI" evidence comes from reviewing a teacher-provided AI-written procedure. |
 
+**Student version:** [Practice Project student project (PDF)](https://github.com/k0b41t/apcsp-course-repo/blob/main/units/03-lists-and-procedures/projects/practice-project-student.pdf), with fillable reflection boxes; the same project as a [web page](practice-project-student.md). Give it to each student. It states the mission, the requirements, the choices, the milestones, AI use and the scoring, and leaves the plan to the student. The rest of this page is the teacher version, with the supports and extensions. To change the student version, edit the `-student.md` file and regenerate the PDF with the AI Education guide's `resources/brand/documents/tools/md2pdf.py`.
+
 ## The task (student-facing)
 
 Build a program for a real user (by role) that a classmate could actually use. It must include:

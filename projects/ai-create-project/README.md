@@ -8,6 +8,8 @@
 | **AI type** | Chat assistant or local model through the classroom [`ask_ai()` procedure](../../units/03-lists-and-procedures/labs/classroom-ai-module.md) (district-approved live option, or an open-weight/local model on school hardware); coding assistant (credited) |
 | **No-AI alternative** | Build the app on the mock `ask_ai()`. The design, input and output checks, test log and attribution work the same way. Confirm with the College Board rules (spring 2027) that a mock or local model meets the AI requirement. |
 
+**Student guide:** [AI Create Project student guide (PDF)](https://github.com/k0b41t/apcsp-course-repo/blob/main/projects/ai-create-project/student-guide.pdf), with fillable written-response boxes; the same guide as a [web page](student-guide.md). Restyled as a Project in the new document style on 2026-12-08; the earlier version is in `archive/projects/ai-create-project/`. To change it, edit `student-guide.md` and regenerate the PDF with the AI Education guide's `resources/brand/documents/tools/md2pdf.py`.
+
 ## Official rules come first
 
 The College Board publishes the official directions, requirements, timing and scoring with the final Course and Exam Description (spring 2027). **This folder doesn't copy them.** It gives the classroom process around them. When the official directions are released:
@@ -20,7 +22,7 @@ The College Board publishes the official directions, requirements, timing and sc
 
 | File | For |
 |---|---|
-| [Student guide](student-guide.md) | Milestones, requirements and the checklist |
+| [Student guide](student-guide.md) ([PDF](student-guide.pdf)) | Mission, requirements, milestones, AI use, written-response practice and scoring |
 | [Test log](test-log.md) | Testing for helpful, safe and respectful responses |
 | [Teacher notes](teacher-notes.md) | Setup, safeguards, conferencing and what to check |
 

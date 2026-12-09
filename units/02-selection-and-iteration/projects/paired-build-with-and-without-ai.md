@@ -9,6 +9,8 @@
 | **AI type** | Coding assistant (district-provisioned, inside the approved editor) |
 | **No-AI alternative** | Build version A, then review and improve a teacher-provided AI-written version B. You still complete the comparison and the decision memo. |
 
+**Student version:** [Paired Build student project (PDF)](https://github.com/k0b41t/apcsp-course-repo/blob/main/units/02-selection-and-iteration/projects/paired-build-with-and-without-ai-student.pdf), with fillable reflection boxes; the same project as a [web page](paired-build-with-and-without-ai-student.md). Give it to each student. It states the mission, the requirements, the choices, the milestones, AI use and the scoring, and leaves the plan to the student. The rest of this page is the teacher version, with the supports and extensions. To change the student version, edit the `-student.md` file and regenerate the PDF with the AI Education guide's `resources/brand/documents/tools/md2pdf.py`.
+
 ## The task (student-facing)
 
 Choose one program from the menu, or propose your own with the same parts. Build it **twice**:

@@ -9,6 +9,8 @@
 | **AI type** | Coding assistant (district-provisioned, inside the approved editor) |
 | **No-AI alternative** | Complete the project without AI. Students on this path meet the "with AI" part of CSP-3 by reviewing a teacher-provided AI-written version of one feature. |
 
+**Student version:** [Mini App student project (PDF)](https://github.com/k0b41t/apcsp-course-repo/blob/main/units/01-purposeful-apps/projects/mini-app-for-a-real-user-student.pdf), with fillable reflection boxes; the same project as a [web page](mini-app-for-a-real-user-student.md). Give it to each student. It states the mission, the requirements, the choices, the milestones, AI use and the scoring, and leaves the plan to the student. The rest of this page is the teacher version, with the supports and extensions. To change the student version, edit the `-student.md` file and regenerate the PDF with the AI Education guide's `resources/brand/documents/tools/md2pdf.py`.
+
 ## The task (student-facing)
 
 Build a small Python app for the person and problem you described in Lesson 1.2. Your app must:
