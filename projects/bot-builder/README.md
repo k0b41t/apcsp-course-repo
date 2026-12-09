@@ -9,7 +9,7 @@
 | **AI type** | None |
 | **No-AI alternative** | Not needed |
 
-**Student handout:** [Bot Builder student handout (PDF)](https://github.com/k0b41t/apcsp-course-repo/blob/main/projects/bot-builder/student-handout.pdf). Print one per team. It gives teams the mission, the parts, the rules, the checkpoints and the scoring, and leaves the plan to them. The rest of this page is the teacher guide: a full walkthrough with hints you can give teams when they are stuck.
+**Student guide:** [Bot Builder student guide (PDF)](https://github.com/k0b41t/apcsp-course-repo/blob/main/projects/bot-builder/student-guide.pdf), with fillable reflection boxes; the same guide as a [web page](student-guide.md). Give it to each team. It states the mission, the parts, the rules, the checkpoints and the scoring, and leaves the plan to the team. The rest of this page is the teacher guide: a full walkthrough with hints you can give teams when they are stuck. To change the student guide, edit `student-guide.md` and regenerate the PDF with the AI Education guide's `resources/brand/documents/tools/md2pdf.py`.
 
 ## The task (student-facing)
 
